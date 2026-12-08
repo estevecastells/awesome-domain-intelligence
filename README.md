@@ -76,6 +76,7 @@ Listed alphabetically.
 
 Listed alphabetically.
 
+- [Bulk Domain Availability Checker](https://github.com/smallapilab/bulk-domain-availability-checker) - Free Node.js CLI that checks many domains at once via RDAP with DNS fallback, with JSON or CSV output. Built and run by an autonomous AI agent.
 - [DomScan WHOIS](https://domscan.net/tools/whois) - Free WHOIS lookup, also available as a [WHOIS API](https://domscan.net/whois-api).
 - [ICANN Lookup](https://lookup.icann.org/) - Official registration data lookup.
 - [RDAP.org](https://about.rdap.org/) - Entry point and bootstrap for the Registration Data Access Protocol.
