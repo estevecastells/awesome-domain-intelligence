@@ -77,6 +77,7 @@ Listed alphabetically.
 Listed alphabetically.
 
 - [DomScan WHOIS](https://domscan.net/tools/whois) - Free WHOIS lookup, also available as a [WHOIS API](https://domscan.net/whois-api).
+- [Findly.tools Domain Age Checker](https://findly.tools/free-tools/domain-age-checker) - Free domain age, expiry date and status code lookup from the registry's own RDAP data.
 - [ICANN Lookup](https://lookup.icann.org/) - Official registration data lookup.
 - [RDAP.org](https://about.rdap.org/) - Entry point and bootstrap for the Registration Data Access Protocol.
 - [who.is](https://who.is/) - Web WHOIS and domain history.
